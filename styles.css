@@ -77,3 +77,23 @@ button:hover {
   border-color: #7a9;
   color: #7a9;
 }
+
+.speed-control {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.speed-control label {
+  font-size: 0.8rem;
+  color: #666;
+  letter-spacing: 0.05em;
+}
+
+.speed-control input[type="range"] {
+  width: 200px;
+  accent-color: #7a9;
+  cursor: pointer;
+}
